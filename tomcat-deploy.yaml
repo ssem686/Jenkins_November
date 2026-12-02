@@ -17,6 +17,6 @@ spec:
        - name: passwd-for-docker-hub
      containers:
        - name: tomcat
-         image:  ssem686/mynewrepo_november:BUILD_NUMBER
+         image:  ssem686/mynewrepo_november:prname-BUILD_NUMBER
          ports:
           - containerPort: 8080
